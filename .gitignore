@@ -1,2 +1,6 @@
 __pycache__/
 outputs/
+
+# Datasets (available on request, not part of this repository)
+01_augmentations/fs_examples/
+02_dataset_augmentations/

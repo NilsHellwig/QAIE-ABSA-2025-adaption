@@ -37,6 +37,10 @@ Führt das Training des T5-Modells durch und speichert detaillierte Ergebnisse i
 
 Die Ergebnisse werden unter `03_results/` gespeichert (Suffix `qaie`).
 
+## Datasets
+
+The datasets and the augmented training data are not included in this repository. They are available on request. Place them in `01_augmentations/fs_examples/` and `02_dataset_augmentations/`. These paths are listed in `.gitignore`.
+
 ## Projektstruktur
 
 - `qaie_const.py`: Zentrale Konstanten.
